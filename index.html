@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Expense Tracker</h1>
+
+    <section class="totals">
+      <div><span>This month</span><strong id="monthTotal">₹0</strong></div>
+      <div><span>All time</span><strong id="allTotal">₹0</strong></div>
+    </section>
+
+    <section class="panel">
+      <h2>Add an expense</h2>
+      <form id="form">
+        <input id="desc" placeholder="What did you spend on?" required maxlength="60">
+        <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount (₹)" required>
+        <select id="category">
+          <option>Food</option><option>Transport</option><option>Shopping</option>
+          <option>Bills</option><option>Health</option><option>Fun</option><option>Other</option>
+        </select>
+        <input id="date" type="date" required>
+        <button type="submit">Add expense</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Spending by category</h2>
+      <div class="chart"><canvas id="chart"></canvas></div>
+      <p id="chartEmpty" class="empty">Add an expense to see your chart.</p>
+    </section>
+
+    <section class="panel">
+      <div class="row">
+        <h2>History</h2>
+        <button id="clear" class="ghost">Clear all</button>
+      </div>
+      <ul id="list"></ul>
+      <p id="listEmpty" class="empty">No expenses yet.</p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
