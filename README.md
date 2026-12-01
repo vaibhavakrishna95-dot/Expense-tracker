@@ -1,4 +1,4 @@
-# Expense Tracker
+y# Expense Tracker
 
 A simple, dependency-free web app to log your spending, see totals, and view a chart of where your money goes.
 
